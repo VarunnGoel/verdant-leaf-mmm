@@ -1,0 +1,30 @@
+{
+  "recommended": {
+    "sum_equals_budget": true,
+    "within_lower_bounds": true,
+    "within_upper_bounds": true,
+    "shares_sum_to_100pct": true,
+    "no_negative": true
+  },
+  "model_optimum": {
+    "sum_equals_budget": true,
+    "within_lower_bounds": true,
+    "within_upper_bounds": true,
+    "shares_sum_to_100pct": true,
+    "no_negative": true
+  },
+  "model_optimum_within_history": {
+    "sum_equals_budget": true,
+    "within_lower_bounds": true,
+    "within_upper_bounds": true,
+    "shares_sum_to_100pct": true,
+    "no_negative": true
+  },
+  "status_quo_16cr": {
+    "sum_equals_budget": true,
+    "within_lower_bounds": true,
+    "within_upper_bounds": true,
+    "shares_sum_to_100pct": true,
+    "no_negative": true
+  }
+}

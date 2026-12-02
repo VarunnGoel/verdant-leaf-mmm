@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Private interview preparation: kept local, never published
+ANALYST_DEFENCE_NOTES.md
+# The code ZIP duplicates this repository
+submission/Verdant_Leaf_MMM_Code.zip

@@ -1,0 +1,5 @@
+estimate,data_used,iroas,low_90,high_90,role
+Geo-holdout experiment (as reported),Test vs synthetic-control regions; 6 test weeks from 7 Apr 2025 plus 4 read weeks,1.39,0.94,1.84,Causal evidence; unchanged
+"Model replay, 2023-24 fit, 20% of clusters dark (out-of-time)",104 weeks to 2024-12-23,1.5816361285738827,0.3711040619495383,1.9659066389106192,Validation against the experiment
+"Model replay, 2023-24 fit, national 20% cut (sensitivity)",104 weeks to 2024-12-23,1.2321274189273905,0.2890977777648785,1.5314821336543674,"Measures the last 20% of spend, not the test design"
+"Model replay, full-sample fit (in-sample)",All 156 weeks incl. test weeks,1.6307398500989103,,,Consistency check only; not validation

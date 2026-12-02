@@ -1,0 +1,20 @@
+week_start,column,original,cleaned,reason
+2025-03-10,(row),duplicate row,dropped,Exact duplicate of the preceding row
+2023-10-02,meta_spend,27.23,2723000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-10-09,meta_spend,25.72,2572000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-10-16,meta_spend,23.8,2380000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-10-23,meta_spend,37.13,3713000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-10-30,meta_spend,42.39,4239000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-11-06,meta_spend,37.93,3793000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-11-13,meta_spend,31.54,3154000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-11-20,meta_spend,16.59,1659000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-11-27,meta_spend,20.68,2068000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-12-04,meta_spend,34.56,3456000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-12-11,meta_spend,35.31,3531000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-12-18,meta_spend,38.35,3835000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2023-12-25,meta_spend,33.94,3394000.0,Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5
+2024-02-12,youtube_spend,,717709.78,"Imputed: impressions x local median CPM (Rs 91.4, +/-4 weeks)"
+2024-02-19,youtube_spend,,1131376.96,"Imputed: impressions x local median CPM (Rs 91.4, +/-4 weeks)"
+2024-08-05,youtube_spend,,1046629.43,"Imputed: impressions x local median CPM (Rs 93.4, +/-4 weeks)"
+2025-05-26,youtube_spend,,777580.39,"Imputed: impressions x local median CPM (Rs 89.7, +/-4 weeks)"
+2024-11-11,tv_spend,-1250000.0,0.0,"Negative spend treated as a credit note: exposure set to 0, credit kept in tv_credit_inr"

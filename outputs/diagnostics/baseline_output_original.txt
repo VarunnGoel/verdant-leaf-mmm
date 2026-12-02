@@ -1,0 +1,45 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:            revenue_inr   R-squared:                       0.872
+Model:                            OLS   Adj. R-squared:                  0.865
+Method:                 Least Squares   F-statistic:                     122.9
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           2.01e-60
+Time:                        00:24:03   Log-Likelihood:                -2499.1
+No. Observations:                 153   AIC:                             5016.
+Df Residuals:                     144   BIC:                             5043.
+Df Model:                           8                                         
+Covariance Type:            nonrobust                                         
+=======================================================================================
+                          coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------
+const                 2.88e+07   1.57e+06     18.398      0.000    2.57e+07    3.19e+07
+meta_spend              0.4046      0.273      1.480      0.141      -0.136       0.945
+google_search_spend    13.7201      0.985     13.936      0.000      11.774      15.666
+youtube_spend          -0.7865      0.787     -1.000      0.319      -2.341       0.768
+influencer_spend        0.4763      0.187      2.550      0.012       0.107       0.845
+tv_spend                0.2363      0.097      2.442      0.016       0.045       0.428
+amazon_ads_spend        1.9367      0.625      3.100      0.002       0.702       3.172
+festive_flag         1.845e+06   1.41e+06      1.311      0.192   -9.37e+05    4.63e+06
+avg_discount_pct    -1.599e+05   1.25e+05     -1.282      0.202   -4.07e+05    8.66e+04
+==============================================================================
+Omnibus:                        4.175   Durbin-Watson:                   1.383
+Prob(Omnibus):                  0.124   Jarque-Bera (JB):                3.738
+Skew:                           0.369   Prob(JB):                        0.154
+Kurtosis:                       3.206   Cond. No.                     3.50e+07
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 3.5e+07. This might indicate that there are
+strong multicollinearity or other numerical problems.
+
+Channel ROI (coefficient = revenue per ₹1 spent):
+  google_search_spend     13.72
+  amazon_ads_spend         1.94
+  influencer_spend         0.48
+  meta_spend               0.40
+  tv_spend                 0.24
+  youtube_spend           -0.79
+
+In-sample R²: 0.872
+Recommendation: shift budget from lowest-ROI to highest-ROI channels.

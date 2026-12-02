@@ -1,0 +1,1804 @@
+{
+  "audit": {
+    "raw_rows": 157,
+    "unique_weeks": 156,
+    "exact_duplicate_rows": 1,
+    "duplicate_week_dates": [
+      "2025-03-10"
+    ],
+    "partial_duplicates": 0,
+    "all_mondays": true,
+    "gaps_not_7_days": 0,
+    "sorted_in_export": true,
+    "first_week": "2023-01-02",
+    "last_week": "2025-12-22",
+    "weeks_per_iso_year": {
+      "2023": 52,
+      "2024": 52,
+      "2025": 52
+    },
+    "missing_by_column": {
+      "youtube_spend": 4
+    },
+    "meta_zeros": 0,
+    "meta_negative": 0,
+    "google_search_zeros": 0,
+    "google_search_negative": 0,
+    "youtube_zeros": 11,
+    "youtube_negative": 0,
+    "influencer_zeros": 0,
+    "influencer_negative": 0,
+    "tv_zeros": 129,
+    "tv_negative": [
+      [
+        "2024-11-11",
+        -1250000.0
+      ]
+    ],
+    "amazon_ads_zeros": 0,
+    "amazon_ads_negative": 0,
+    "meta_typical_cpm": 139.67663116399285,
+    "meta_cpm_range_normal": [
+      113.98112854230882,
+      168.57438000768278
+    ],
+    "meta_suspect_weeks": [
+      "2023-10-02",
+      "2023-10-09",
+      "2023-10-16",
+      "2023-10-23",
+      "2023-10-30",
+      "2023-11-06",
+      "2023-11-13",
+      "2023-11-20",
+      "2023-11-27",
+      "2023-12-04",
+      "2023-12-11",
+      "2023-12-18",
+      "2023-12-25"
+    ],
+    "meta_suspect_value_range": [
+      16.59,
+      42.39
+    ],
+    "meta_suspect_implied_multiplier_median": 101606.70029540981,
+    "meta_suspect_implied_multiplier_range": [
+      89675.29050892896,
+      115384.1001972224
+    ],
+    "meta_rescaled_cpm_range": [
+      121.05362084138801,
+      155.75821429882657
+    ],
+    "youtube_zero_weeks_with_zero_impr": 11,
+    "youtube_zero_weeks": 11,
+    "youtube_missing_weeks": [
+      "2024-02-12",
+      "2024-02-19",
+      "2024-08-05",
+      "2025-05-26"
+    ],
+    "youtube_missing_have_impressions": true,
+    "youtube_missing_impr_range": [
+      7851832,
+      12377401
+    ],
+    "youtube_cpm_median": 90.54134646036478,
+    "tv_nonzero_weeks": 28,
+    "tv_positive_weeks": 27,
+    "tv_flight_before_credit": {
+      "weeks": 5,
+      "spend": 60527198.0
+    },
+    "tv_positive_overlap_festive_or_sale": 15,
+    "tv_positive_overlap_launch": 3,
+    "tv_flights": 6,
+    "aov_min_max": [
+      501.845921280216,
+      628.8758975174204
+    ],
+    "aov_cv": 0.05051357283833937,
+    "top_revenue_spikes": [
+      [
+        "2024-07-15",
+        0.322,
+        1,
+        0
+      ],
+      [
+        "2025-12-15",
+        0.293,
+        1,
+        0
+      ],
+      [
+        "2024-12-16",
+        0.257,
+        1,
+        0
+      ],
+      [
+        "2025-07-14",
+        0.252,
+        1,
+        0
+      ],
+      [
+        "2023-12-18",
+        0.233,
+        1,
+        0
+      ]
+    ],
+    "top_spikes_all_promo_weeks": true,
+    "corr_search_amazon": 0.7658546380429329,
+    "corr_search_brandsearch": 0.9396574335973643,
+    "corr_search_revenue": 0.9114304205837895,
+    "corr_brandsearch_revenue": 0.9476278586111132,
+    "corr_amazon_marketplace": 0.6811483722622688,
+    "corr_tv_festive": 0.7429115871232468,
+    "corr_discount_marketplace": 0.8621598157076288
+  },
+  "corrections": [
+    {
+      "week_start": "2025-03-10",
+      "column": "(row)",
+      "original": "duplicate row",
+      "cleaned": "dropped",
+      "reason": "Exact duplicate of the preceding row"
+    },
+    {
+      "week_start": "2023-10-02",
+      "column": "meta_spend",
+      "original": 27.23,
+      "cleaned": 2723000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-10-09",
+      "column": "meta_spend",
+      "original": 25.72,
+      "cleaned": 2572000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-10-16",
+      "column": "meta_spend",
+      "original": 23.8,
+      "cleaned": 2380000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-10-23",
+      "column": "meta_spend",
+      "original": 37.13,
+      "cleaned": 3713000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-10-30",
+      "column": "meta_spend",
+      "original": 42.39,
+      "cleaned": 4239000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-11-06",
+      "column": "meta_spend",
+      "original": 37.93,
+      "cleaned": 3793000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-11-13",
+      "column": "meta_spend",
+      "original": 31.54,
+      "cleaned": 3154000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-11-20",
+      "column": "meta_spend",
+      "original": 16.59,
+      "cleaned": 1659000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-11-27",
+      "column": "meta_spend",
+      "original": 20.68,
+      "cleaned": 2068000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-12-04",
+      "column": "meta_spend",
+      "original": 34.56,
+      "cleaned": 3456000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-12-11",
+      "column": "meta_spend",
+      "original": 35.31,
+      "cleaned": 3531000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-12-18",
+      "column": "meta_spend",
+      "original": 38.35,
+      "cleaned": 3835000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2023-12-25",
+      "column": "meta_spend",
+      "original": 33.94,
+      "cleaned": 3394000.0,
+      "reason": "Value in lakh (implied CPM ~1e-5x normal); multiplied by 1e5"
+    },
+    {
+      "week_start": "2024-02-12",
+      "column": "youtube_spend",
+      "original": NaN,
+      "cleaned": 717709.78,
+      "reason": "Imputed: impressions x local median CPM (Rs 91.4, +/-4 weeks)"
+    },
+    {
+      "week_start": "2024-02-19",
+      "column": "youtube_spend",
+      "original": NaN,
+      "cleaned": 1131376.96,
+      "reason": "Imputed: impressions x local median CPM (Rs 91.4, +/-4 weeks)"
+    },
+    {
+      "week_start": "2024-08-05",
+      "column": "youtube_spend",
+      "original": NaN,
+      "cleaned": 1046629.43,
+      "reason": "Imputed: impressions x local median CPM (Rs 93.4, +/-4 weeks)"
+    },
+    {
+      "week_start": "2025-05-26",
+      "column": "youtube_spend",
+      "original": NaN,
+      "cleaned": 777580.39,
+      "reason": "Imputed: impressions x local median CPM (Rs 89.7, +/-4 weeks)"
+    },
+    {
+      "week_start": "2024-11-11",
+      "column": "tv_spend",
+      "original": -1250000.0,
+      "cleaned": 0.0,
+      "reason": "Negative spend treated as a credit note: exposure set to 0, credit kept in tv_credit_inr"
+    }
+  ],
+  "baseline": {
+    "n_obs": 153,
+    "r2": 0.8722837872888114,
+    "coef": {
+      "meta": 0.40462411307021284,
+      "google_search": 13.720051501146237,
+      "youtube": -0.7864979335585502,
+      "influencer": 0.47625163472034093,
+      "tv": 0.2363001786909967,
+      "amazon_ads": 1.936664809782346
+    },
+    "se": {
+      "meta": 0.27330933305433924,
+      "google_search": 0.9845109274434776,
+      "youtube": 0.7866350500061429,
+      "influencer": 0.1867860944462598,
+      "tv": 0.09674785801194452,
+      "amazon_ads": 0.6247363449972385
+    },
+    "durbin_watson": 1.3833860835025351,
+    "condition_number": 34962542.387735896,
+    "breusch_pagan_p": 0.10479738641276416,
+    "lag1_autocorr": 0.2905877711957495,
+    "vif": {
+      "meta_spend": 1.6908649619555887,
+      "google_search_spend": 3.1625536156402343,
+      "youtube_spend": 1.0270288129256886,
+      "influencer_spend": 1.0746289353217051,
+      "tv_spend": 2.4163208016165165,
+      "amazon_ads_spend": 3.274632349582921,
+      "festive_flag": 2.288843182850912,
+      "avg_discount_pct": 2.3190506966489615
+    },
+    "clean_coef": {
+      "meta": 1.5944325902336034,
+      "google_search": 13.388640453970357,
+      "youtube": -0.5369921216981748,
+      "influencer": 0.5213642878246643,
+      "tv": 0.23109942504754688,
+      "amazon_ads": 1.64266912981735
+    },
+    "clean_r2": 0.8787407613212361,
+    "split_coefs": {
+      "2023-24": {
+        "meta": 1.6668806980220108,
+        "google_search": 13.512261351289052,
+        "youtube": -1.183578341319265,
+        "influencer": 0.5412656850691002,
+        "tv": 0.3401744677945762,
+        "amazon_ads": 2.277458526741243
+      },
+      "2025": {
+        "meta": 0.9931750525719716,
+        "google_search": 10.099288303966457,
+        "youtube": 2.5141581865564646,
+        "influencer": 0.3285381355495518,
+        "tv": -0.03408933610135323,
+        "amazon_ads": 0.38089286116134335
+      }
+    },
+    "rows_dropped": 4,
+    "clean_cv_mae": 3186815.844182198,
+    "clean_durbin_watson": 1.4319705981439568,
+    "clean_n_params": 9
+  },
+  "comparison": [
+    {
+      "key": "corrected",
+      "model": "Corrected linear: raw spend + trend, season, controls",
+      "n_obs": 156,
+      "n_params": 18,
+      "r2_in_sample": 0.9354984290649835,
+      "cv_mae_2023_24": 1790701.6806406653,
+      "holdout_mae": 2703913.704932857,
+      "holdout_rmse": 3349646.118003614,
+      "holdout_wape": 0.04502319460233126,
+      "holdout_r2": 0.7796458205281734,
+      "durbin_watson": 1.9123486275548398,
+      "ljung_box_p_lag4": 0.8501911797190598,
+      "breusch_pagan_p": 0.3666897384180972,
+      "max_media_vif": 12.058301614353583,
+      "coef_drift_train_vs_full": 0.9977875995006528,
+      "meta_lift_replay_train_only": 0.9292209952103687,
+      "meta_lift_replay_full_sample": 1.0867370438986759,
+      "coef_meta": 1.0867370438986759,
+      "coef_google_search": 3.126309571789509,
+      "coef_youtube": 0.30231167636821965,
+      "coef_influencer": 0.4669668802076382,
+      "coef_tv": 0.19239169821079782,
+      "coef_amazon_ads": 0.8193527444473889,
+      "se_meta": 0.330831938914459,
+      "se_google_search": 1.6174379285582747,
+      "se_youtube": 0.7399613740043391,
+      "se_influencer": 0.12258598848760302,
+      "se_tv": 0.08878596495125979,
+      "se_amazon_ads": 0.4394199159014349
+    },
+    {
+      "key": "adstock",
+      "model": "Adstock (linear response)",
+      "n_obs": 156,
+      "n_params": 18,
+      "r2_in_sample": 0.9457635729503383,
+      "cv_mae_2023_24": 1596084.2911904377,
+      "holdout_mae": 2096533.995456566,
+      "holdout_rmse": 2841602.8729604613,
+      "holdout_wape": 0.03490964149323249,
+      "holdout_r2": 0.8414193462193033,
+      "durbin_watson": 2.185335860889618,
+      "ljung_box_p_lag4": 0.40239314737799753,
+      "breusch_pagan_p": 0.14433966339322582,
+      "max_media_vif": 11.758412222767154,
+      "coef_drift_train_vs_full": 0.45092063994735126,
+      "meta_lift_replay_train_only": 1.2383050944389962,
+      "meta_lift_replay_full_sample": 1.1037393566309626,
+      "coef_meta": 1.1037955581449914,
+      "coef_google_search": 3.4194843196662212,
+      "coef_youtube": 2.5479977825242024,
+      "coef_influencer": 1.9773496993440047,
+      "coef_tv": 0.23806460565411458,
+      "coef_amazon_ads": 0.8668382762788465,
+      "se_meta": 0.31301975813136373,
+      "se_google_search": 1.3062364418905568,
+      "se_youtube": 1.2784885600048672,
+      "se_influencer": 0.23186356668926647,
+      "se_tv": 0.07810831145798594,
+      "se_amazon_ads": 0.5458012447086582
+    },
+    {
+      "key": "final",
+      "model": "Final: adstock + saturation",
+      "n_obs": 156,
+      "n_params": 18,
+      "r2_in_sample": 0.9403278572582979,
+      "cv_mae_2023_24": 1571476.8475073155,
+      "holdout_mae": 2367667.41416429,
+      "holdout_rmse": 3098289.3742981222,
+      "holdout_wape": 0.03942431688816205,
+      "holdout_r2": 0.8114756757386995,
+      "durbin_watson": 2.0623061927594097,
+      "ljung_box_p_lag4": 0.7842653179220885,
+      "breusch_pagan_p": 0.18154451840362712,
+      "max_media_vif": 15.139079797721356,
+      "coef_drift_train_vs_full": 0.33406685483390014,
+      "meta_lift_replay_train_only": 1.5816361285738827,
+      "meta_lift_replay_full_sample": 1.6307398500989103,
+      "coef_meta": 2.29326610449085,
+      "coef_google_search": 3.149451139840032,
+      "coef_youtube": 3.595075420821921,
+      "coef_influencer": 1.7794116928768648,
+      "coef_tv": 0.4489345468615136,
+      "coef_amazon_ads": 1.3862263705977784,
+      "se_meta": 0.5658949424944915,
+      "se_google_search": 2.948404125145349,
+      "se_youtube": 2.37086906987588,
+      "se_influencer": 0.31824558368593214,
+      "se_tv": 0.10859248566952123,
+      "se_amazon_ads": 0.9099361099987934
+    },
+    {
+      "key": "final_brand",
+      "model": "Final + brand search",
+      "n_obs": 156,
+      "n_params": 19,
+      "r2_in_sample": 0.9435260465357367,
+      "cv_mae_2023_24": 1589381.0208248852,
+      "holdout_mae": 2313123.7052833457,
+      "holdout_rmse": 3013938.126744083,
+      "holdout_wape": 0.03851610298518151,
+      "holdout_r2": 0.8216011286519039,
+      "durbin_watson": 2.116723640287315,
+      "ljung_box_p_lag4": 0.6187553994338406,
+      "breusch_pagan_p": 0.2528564815774117,
+      "max_media_vif": 15.441413516990547,
+      "coef_drift_train_vs_full": 0.4145236429936994,
+      "meta_lift_replay_train_only": 1.615439282816513,
+      "meta_lift_replay_full_sample": 1.9039168775708777,
+      "coef_meta": 2.677427696904889,
+      "coef_google_search": 1.9791361422818738,
+      "coef_youtube": 3.470382646077047,
+      "coef_influencer": 1.81068914709791,
+      "coef_tv": 0.26763894962028933,
+      "coef_amazon_ads": 1.9544560222916405,
+      "se_meta": 0.5255822437204449,
+      "se_google_search": 2.651170009301553,
+      "se_youtube": 2.426436673916207,
+      "se_influencer": 0.33012549344533243,
+      "se_tv": 0.13206113545696052,
+      "se_amazon_ads": 0.9918832856096561
+    },
+    {
+      "key": "final_organic",
+      "model": "Final + organic traffic",
+      "n_obs": 156,
+      "n_params": 19,
+      "r2_in_sample": 0.9477150939107671,
+      "cv_mae_2023_24": 1662470.411580786,
+      "holdout_mae": 2206992.1191474446,
+      "holdout_rmse": 2907294.2926717335,
+      "holdout_wape": 0.03674889308963885,
+      "holdout_r2": 0.8340025452354567,
+      "durbin_watson": 2.1803296335699067,
+      "ljung_box_p_lag4": 0.6410011171039393,
+      "breusch_pagan_p": 0.2553793073891781,
+      "max_media_vif": 15.257451589684788,
+      "coef_drift_train_vs_full": 1.3783874643472351,
+      "meta_lift_replay_train_only": 0.11691621554501087,
+      "meta_lift_replay_full_sample": -0.5047465548261921,
+      "coef_meta": -0.7098116633816431,
+      "coef_google_search": 2.036509189164814,
+      "coef_youtube": -0.25373784336023064,
+      "coef_influencer": -0.37739384783029273,
+      "coef_tv": -0.297852105098118,
+      "coef_amazon_ads": 2.085024741607107,
+      "se_meta": 0.7778739205322128,
+      "se_google_search": 2.4319378924612813,
+      "se_youtube": 2.2673333964997258,
+      "se_influencer": 0.6157136735354668,
+      "se_tv": 0.22065741213546128,
+      "se_amazon_ads": 0.9028363958318618
+    },
+    {
+      "key": "final_both",
+      "model": "Final + both demand indices",
+      "n_obs": 156,
+      "n_params": 20,
+      "r2_in_sample": 0.9491271117967461,
+      "cv_mae_2023_24": 1682174.8817836097,
+      "holdout_mae": 2203074.7617796,
+      "holdout_rmse": 2870342.839361728,
+      "holdout_wape": 0.03668366469763153,
+      "holdout_r2": 0.8381953556344537,
+      "durbin_watson": 2.1869794793695836,
+      "ljung_box_p_lag4": 0.6624997156338821,
+      "breusch_pagan_p": 0.35824673501129234,
+      "max_media_vif": 15.490766863035857,
+      "coef_drift_train_vs_full": 5.715746743345821,
+      "meta_lift_replay_train_only": 0.16682924473180474,
+      "meta_lift_replay_full_sample": -0.09462439900407249,
+      "coef_meta": -0.1330677771078541,
+      "coef_google_search": 1.3533859190157465,
+      "coef_youtube": 0.06384859582151847,
+      "coef_influencer": -0.13031344447679505,
+      "coef_tv": -0.3435669373350798,
+      "coef_amazon_ads": 2.40012614928086,
+      "se_meta": 0.7596651999741718,
+      "se_google_search": 2.2744335774847224,
+      "se_youtube": 2.3880093397126676,
+      "se_influencer": 0.6313714093737306,
+      "se_tv": 0.22831532704834384,
+      "se_amazon_ads": 0.9618324753468805
+    }
+  ],
+  "kappa_selection": [
+    {
+      "kappa": Infinity,
+      "decay_meta": 0.2,
+      "decay_google_search": 0.0,
+      "decay_youtube": 0.8,
+      "decay_influencer": 0.8,
+      "decay_tv": 0.2,
+      "decay_amazon_ads": 0.2,
+      "cv_mae": 1596084.2911904377,
+      "holdout_wape": 0.03490964149323249
+    },
+    {
+      "kappa": 5.0,
+      "decay_meta": 0.2,
+      "decay_google_search": 0.0,
+      "decay_youtube": 0.8,
+      "decay_influencer": 0.8,
+      "decay_tv": 0.4,
+      "decay_amazon_ads": 0.2,
+      "cv_mae": 1578983.6127316663,
+      "holdout_wape": 0.03616920425182557
+    },
+    {
+      "kappa": 3.0,
+      "decay_meta": 0.2,
+      "decay_google_search": 0.0,
+      "decay_youtube": 0.8,
+      "decay_influencer": 0.4,
+      "decay_tv": 0.4,
+      "decay_amazon_ads": 0.0,
+      "cv_mae": 1571476.8475073155,
+      "holdout_wape": 0.03942431688816205
+    },
+    {
+      "kappa": 2.0,
+      "decay_meta": 0.2,
+      "decay_google_search": 0.0,
+      "decay_youtube": 0.8,
+      "decay_influencer": 0.4,
+      "decay_tv": 0.4,
+      "decay_amazon_ads": 0.0,
+      "cv_mae": 1559436.355224478,
+      "holdout_wape": 0.03965535798514425
+    }
+  ],
+  "final": {
+    "decays": {
+      "meta": 0.2,
+      "google_search": 0.0,
+      "youtube": 0.8,
+      "influencer": 0.4,
+      "tv": 0.4,
+      "amazon_ads": 0.0
+    },
+    "kappa": 3.0,
+    "ref_live_week_spend": {
+      "meta": 3290131.9615384615,
+      "google_search": 1226842.8173076923,
+      "youtube": 903052.1579996129,
+      "influencer": 1061576.9326923077,
+      "tv": 9921401.611111112,
+      "amazon_ads": 2598276.75
+    },
+    "r2": 0.9403278572582979,
+    "adj_r2": 0.9329769411234505,
+    "n_obs": 156,
+    "n_params": 18,
+    "diagnostics": {
+      "durbin_watson": 2.0623061927594097,
+      "ljung_box_p_lag4": 0.7842653179220885,
+      "ljung_box_p_lag8": 0.43394388185411914,
+      "breusch_pagan_p": 0.18154451840362712,
+      "lag1_autocorr": -0.03646980619009077
+    },
+    "vif_media": {
+      "meta": 2.290552556432431,
+      "google_search": 15.139079797721356,
+      "youtube": 1.361585788674732,
+      "influencer": 1.3789584698772146,
+      "tv": 3.7942347641453678,
+      "amazon_ads": 5.690115356427169
+    },
+    "coef": {
+      "const": 11282927.210429937,
+      "trend": 4740202.420812273,
+      "sin1": 1311795.2801355938,
+      "cos1": -2498847.915351795,
+      "sin2": -960782.593789875,
+      "cos2": -317585.20482155826,
+      "festive_flag": 5676328.779936859,
+      "marketplace_sale_flag": 7618395.551690958,
+      "competitor_promo_flag": -771373.3637329331,
+      "new_launch_flag": 2756371.8016089704,
+      "avg_discount_pct": 369684.6303875145,
+      "price_index": 125864.56097561156,
+      "meta": 2.29326610449085,
+      "google_search": 3.149451139840032,
+      "youtube": 3.595075420821921,
+      "influencer": 1.7794116928768648,
+      "tv": 0.4489345468615136,
+      "amazon_ads": 1.3862263705977784
+    },
+    "se": {
+      "const": 19549932.500472393,
+      "trend": 861663.6540091354,
+      "sin1": 325772.9591888096,
+      "cos1": 370047.8097080408,
+      "sin2": 254038.11972083503,
+      "cos2": 319727.97810898925,
+      "festive_flag": 1582851.24498583,
+      "marketplace_sale_flag": 1973095.0663957486,
+      "competitor_promo_flag": 545658.8390252468,
+      "new_launch_flag": 592040.708736536,
+      "avg_discount_pct": 152105.1566311666,
+      "price_index": 192744.13712374432,
+      "meta": 0.5658949424944915,
+      "google_search": 2.948404125145349,
+      "youtube": 2.37086906987588,
+      "influencer": 0.31824558368593214,
+      "tv": 0.10859248566952123,
+      "amazon_ads": 0.9099361099987934
+    },
+    "p": {
+      "const": 0.5638490599141551,
+      "trend": 3.771695084753271e-08,
+      "sin1": 5.6561211737066387e-05,
+      "cos1": 1.4504833514145149e-11,
+      "sin2": 0.00015554771070432988,
+      "cos2": 0.3205646854558054,
+      "festive_flag": 0.0003356067047644146,
+      "marketplace_sale_flag": 0.00011285938062264012,
+      "competitor_promo_flag": 0.15746321451443934,
+      "new_launch_flag": 3.228609540578686e-06,
+      "avg_discount_pct": 0.015079908095945923,
+      "price_index": 0.5137474502760249,
+      "meta": 5.068208811616956e-05,
+      "google_search": 0.28543552787064064,
+      "youtube": 0.12943001074411567,
+      "influencer": 2.253547398767621e-08,
+      "tv": 3.563147026161227e-05,
+      "amazon_ads": 0.12765050109017756
+    },
+    "holdout_quarter_error": [
+      {
+        "iso_quarter": 1,
+        "mean": 843545.3308177023,
+        "count": 13,
+        "error_pct_of_actual": 0.01589393183658055
+      },
+      {
+        "iso_quarter": 2,
+        "mean": 713974.4905644426,
+        "count": 13,
+        "error_pct_of_actual": 0.011814888674444461
+      },
+      {
+        "iso_quarter": 3,
+        "mean": -900207.5128502226,
+        "count": 13,
+        "error_pct_of_actual": -0.014495942875602054
+      },
+      {
+        "iso_quarter": 4,
+        "mean": -1213215.0141195415,
+        "count": 13,
+        "error_pct_of_actual": -0.018774626947268974
+      }
+    ],
+    "holdout_resid": {
+      "lag1_autocorr": 0.16221666761548506,
+      "share_weeks_over": 0.5
+    }
+  },
+  "holdout": [
+    {
+      "model": "Seasonal naive (last year x growth)",
+      "MAE": 4197821.281826844,
+      "RMSE": 5553812.359690713,
+      "WAPE": 0.06989843060919389,
+      "R2": 0.3942326763006855,
+      "Bias": 913915.03202461
+    },
+    {
+      "model": "Baseline spec (cleaned data)",
+      "MAE": 2769212.1329930746,
+      "RMSE": 3469601.3868324975,
+      "WAPE": 0.04611048663699126,
+      "R2": 0.7635808764010927,
+      "Bias": 281118.855836475
+    },
+    {
+      "model": "No media: trend + season + controls",
+      "MAE": 2811995.85147177,
+      "RMSE": 3526000.079028837,
+      "WAPE": 0.04682288351539885,
+      "R2": 0.7558323782964965,
+      "Bias": 311983.3996878683
+    },
+    {
+      "model": "Adstock (linear response)",
+      "MAE": 2096533.995456566,
+      "RMSE": 2841602.8729604613,
+      "WAPE": 0.03490964149323249,
+      "R2": 0.8414193462193033,
+      "Bias": -219494.85831614712
+    },
+    {
+      "model": "Final: adstock + saturation",
+      "MAE": 2367667.41416429,
+      "RMSE": 3098289.3742981222,
+      "WAPE": 0.03942431688816205,
+      "R2": 0.8114756757386995,
+      "Bias": -138975.6763969048
+    }
+  ],
+  "lift": {
+    "train_rows": 104,
+    "train_last_week": "2024-12-23",
+    "train_meta_coef": 2.224212846136445,
+    "full_meta_coef": 2.29326610449085,
+    "test_weeks": 6,
+    "read_window_weeks": 10,
+    "withheld_reported_inr": 4459000.0,
+    "withheld_from_data_inr": 4459196.0,
+    "meta_spend_in_test_inr": 22295980.0,
+    "incremental_revenue_reported_inr": 6209000.0,
+    "reported_iroas_recomputed": 1.3924646781789638,
+    "experiment_iroas": 1.39,
+    "experiment_ci90": [
+      0.94,
+      1.84
+    ],
+    "model_replay_iroas": 1.5816361285738827,
+    "model_replay_p05": 0.3711040619495383,
+    "model_replay_p95": 1.9659066389106192,
+    "model_replay_p50": 1.2099399749205793,
+    "model_replay_share_above_1": 0.697,
+    "model_point_inside_experiment_ci": true,
+    "experiment_inside_model_band": true,
+    "replay_train_only_by_kappa": {
+      "linear": {
+        "dark_regions": 1.2383050944389962,
+        "national_cut": 1.2383050944389955
+      },
+      "kappa_5": {
+        "dark_regions": 1.4739625483779117,
+        "national_cut": 1.258031124171624
+      },
+      "kappa_2": {
+        "dark_regions": 1.7333153450616692,
+        "national_cut": 1.2193222237450285
+      }
+    },
+    "national_cut_replay": 1.2321274189273905,
+    "national_cut_p05": 0.2890977777648785,
+    "national_cut_p95": 1.5314821336543674,
+    "full_sample_replay_in_sample": 1.6307398500989103,
+    "tv_on_during_test": 2,
+    "meta_stress_scale": 0.57642547947975
+  },
+  "performance": [
+    {
+      "channel": "meta",
+      "label": "Meta",
+      "spend_2023_25_cr": 54.2794521,
+      "spend_2025_cr": 20.0620797,
+      "share_of_2025_spend": 0.30826530157355087,
+      "contribution_2025_cr": 32.93865056362292,
+      "decay": 0.2,
+      "half_life_weeks": 0.43067655807339306,
+      "beta_first_rupee": 2.29326610449085,
+      "avg_roas": 1.6424071366022954,
+      "avg_roas_p05": 0.589193086662319,
+      "avg_roas_p95": 2.3408802203448187,
+      "avg_roas_p10": 0.8630875494674485,
+      "avg_roas_p90": 2.1269328319908154,
+      "marginal_roas": 1.1780885618802959,
+      "marginal_p05": 0.4226245859913745,
+      "marginal_p95": 1.6790990192755375,
+      "prob_avg_roas_gt_1": 0.838,
+      "prob_positive": 0.993,
+      "hac_t": 4.052459091403125
+    },
+    {
+      "channel": "google_search",
+      "label": "Google Search",
+      "spend_2023_25_cr": 22.1224945,
+      "spend_2025_cr": 9.3633292,
+      "share_of_2025_spend": 0.14387289566846026,
+      "contribution_2025_cr": 19.57664953513231,
+      "decay": 0.0,
+      "half_life_weeks": 0.0,
+      "beta_first_rupee": 3.149451139840032,
+      "avg_roas": 2.0907787301905727,
+      "avg_roas_p05": -1.0003318723074344,
+      "avg_roas_p95": 5.111397880213407,
+      "avg_roas_p10": -0.30914701881227924,
+      "avg_roas_p90": 4.507460872150168,
+      "marginal_roas": 1.3964400215674888,
+      "marginal_p05": -0.6681259193852204,
+      "marginal_p95": 3.4139244210862176,
+      "prob_avg_roas_gt_1": 0.731,
+      "prob_positive": 0.872,
+      "hac_t": 1.0681884186024775
+    },
+    {
+      "channel": "youtube",
+      "label": "YouTube",
+      "spend_2023_25_cr": 12.600237855604478,
+      "spend_2025_cr": 3.9309371388081944,
+      "share_of_2025_spend": 0.06040109204437959,
+      "contribution_2025_cr": 10.99367198375003,
+      "decay": 0.8,
+      "half_life_weeks": 3.1062837195053903,
+      "beta_first_rupee": 3.595075420821921,
+      "avg_roas": 2.8010995361655193,
+      "avg_roas_p05": -3.0012953513633773,
+      "avg_roas_p95": 7.34534372773499,
+      "avg_roas_p10": -1.84606499801966,
+      "avg_roas_p90": 5.898919950190308,
+      "marginal_roas": 2.18456444932807,
+      "marginal_p05": -2.3406962308441877,
+      "marginal_p95": 5.7285992762938305,
+      "prob_avg_roas_gt_1": 0.631,
+      "prob_positive": 0.749,
+      "hac_t": 1.5163534193012735
+    },
+    {
+      "channel": "influencer",
+      "label": "Influencer",
+      "spend_2023_25_cr": 16.0027381,
+      "spend_2025_cr": 4.962338,
+      "share_of_2025_spend": 0.0762491547713217,
+      "contribution_2025_cr": 5.516878616083006,
+      "decay": 0.4,
+      "half_life_weeks": 0.7564707973660301,
+      "beta_first_rupee": 1.7794116928768648,
+      "avg_roas": 1.1115726799129872,
+      "avg_roas_p05": 0.6562282913233357,
+      "avg_roas_p95": 1.4677688190198273,
+      "avg_roas_p10": 0.7554567467330796,
+      "avg_roas_p90": 1.3780114520779094,
+      "marginal_roas": 0.751663555977331,
+      "marginal_p05": 0.4437522619102501,
+      "marginal_p95": 0.9925291884138909,
+      "prob_avg_roas_gt_1": 0.638,
+      "prob_positive": 1.0,
+      "hac_t": 5.591316216450367
+    },
+    {
+      "channel": "tv",
+      "label": "TV",
+      "spend_2023_25_cr": 27.6705247,
+      "spend_2025_cr": 9.8120018,
+      "share_of_2025_spend": 0.15076700617021394,
+      "contribution_2025_cr": 3.4131343660473346,
+      "decay": 0.4,
+      "half_life_weeks": 0.7564707973660301,
+      "beta_first_rupee": 0.4489345468615136,
+      "avg_roas": 0.34781965673786486,
+      "avg_roas_p05": 0.19512824813065716,
+      "avg_roas_p95": 0.5011799499193547,
+      "avg_roas_p10": 0.2301119497247779,
+      "avg_roas_p90": 0.46423478689865,
+      "marginal_roas": 0.2717434470027894,
+      "marginal_p05": 0.15244918372914923,
+      "marginal_p95": 0.3915602943119818,
+      "prob_avg_roas_gt_1": 0.0,
+      "prob_positive": 1.0,
+      "hac_t": 4.1341216576232815
+    },
+    {
+      "channel": "amazon_ads",
+      "label": "Amazon Ads",
+      "spend_2023_25_cr": 43.9719564,
+      "spend_2025_cr": 16.9498782,
+      "share_of_2025_spend": 0.2604445497720735,
+      "contribution_2025_cr": 16.42118561793962,
+      "decay": 0.0,
+      "half_life_weeks": 0.0,
+      "beta_first_rupee": 1.3862263705977784,
+      "avg_roas": 0.9688084730862326,
+      "avg_roas_p05": -0.24896057535721663,
+      "avg_roas_p95": 2.0502667639290473,
+      "avg_roas_p10": 0.02636560389753129,
+      "avg_roas_p90": 1.8185461486160703,
+      "marginal_roas": 0.6801198041449871,
+      "marginal_p05": -0.17477450131332842,
+      "marginal_p95": 1.4393216705530234,
+      "prob_avg_roas_gt_1": 0.462,
+      "prob_positive": 0.907,
+      "hac_t": 1.523432640341767
+    }
+  ],
+  "reference_quarter_cr": {
+    "meta": 5.015519925,
+    "google_search": 2.3408323,
+    "youtube": 0.9827342847020486,
+    "influencer": 1.2405845,
+    "tv": 2.45300045,
+    "amazon_ads": 4.23746955
+  },
+  "reference_quarter_total_cr": 16.27014100970205,
+  "youtube_ref_if_missing_as_zero_cr": 0.963294775,
+  "budget": {
+    "scenarios": [
+      {
+        "scenario": "2025 average quarter (Rs 16.27 Cr)",
+        "meta_cr": 5.015519925,
+        "google_search_cr": 2.3408323,
+        "youtube_cr": 0.9827342847020486,
+        "influencer_cr": 1.2405845,
+        "tv_cr": 2.45300045,
+        "amazon_ads_cr": 4.23746955,
+        "total_cr": 16.27014100970205,
+        "incremental_media_revenue_cr": 22.221922667732194,
+        "uplift_vs_status_quo_cr": 0.2636614212240249,
+        "uplift_p10_cr": 0.14766228885106653,
+        "uplift_p50_cr": 0.2449470278454897,
+        "uplift_p90_cr": 0.3370186839062501,
+        "share_refits_positive_uplift": 0.999,
+        "uplift_under_linear_cr": 0.37780882251436115,
+        "uplift_under_kappa_5_cr": 0.30888268325781226,
+        "uplift_under_kappa_2_cr": 0.22774576239263117,
+        "uplift_under_slow_influencer_cr": 0.264959852301836,
+        "uplift_under_slow_tv_cr": 0.276538066204673,
+        "uplift_under_plus_brand_cr": 0.2741531290373027,
+        "uplift_under_plus_organic_cr": 0.06391330523364916,
+        "uplift_under_meta_at_experiment_low_cr": 0.22191123436928392,
+        "media_revenue_p10_cr": 12.663446035238449,
+        "media_revenue_p90_cr": 28.383645318568455
+      },
+      {
+        "scenario": "Status quo mix scaled to Rs 16 Cr",
+        "meta_cr": 4.932244825176814,
+        "google_search_cr": 2.301966330695364,
+        "youtube_cr": 0.9664174727100735,
+        "influencer_cr": 1.2199864763411474,
+        "tv_cr": 2.412272098723423,
+        "amazon_ads_cr": 4.167112796353177,
+        "total_cr": 16.0,
+        "incremental_media_revenue_cr": 21.95826124650817,
+        "uplift_vs_status_quo_cr": 0.0,
+        "uplift_p10_cr": 0.0,
+        "uplift_p50_cr": 0.0,
+        "uplift_p90_cr": 0.0,
+        "share_refits_positive_uplift": 0.0,
+        "uplift_under_linear_cr": 0.0,
+        "uplift_under_kappa_5_cr": 0.0,
+        "uplift_under_kappa_2_cr": 0.0,
+        "uplift_under_slow_influencer_cr": 0.0,
+        "uplift_under_slow_tv_cr": 0.0,
+        "uplift_under_plus_brand_cr": 0.0,
+        "uplift_under_plus_organic_cr": 0.0,
+        "uplift_under_meta_at_experiment_low_cr": 0.0,
+        "media_revenue_p10_cr": 12.514576148519666,
+        "media_revenue_p90_cr": 28.048798565546353
+      },
+      {
+        "scenario": "Model optimum (50-150% bounds only)",
+        "meta_cr": 6.91,
+        "google_search_cr": 3.51,
+        "youtube_cr": 1.47,
+        "influencer_cr": 0.76,
+        "tv_cr": 1.23,
+        "amazon_ads_cr": 2.1200000000000006,
+        "total_cr": 16.0,
+        "incremental_media_revenue_cr": 24.13315673420841,
+        "uplift_vs_status_quo_cr": 2.1748954877002387,
+        "uplift_p10_cr": -0.616333990774021,
+        "uplift_p50_cr": 1.9047166833787195,
+        "uplift_p90_cr": 4.315074621023128,
+        "share_refits_positive_uplift": 0.834,
+        "uplift_under_linear_cr": 4.631488950916487,
+        "uplift_under_kappa_5_cr": 2.6203542539702,
+        "uplift_under_kappa_2_cr": 1.528407545925504,
+        "uplift_under_slow_influencer_cr": 2.1441916873846263,
+        "uplift_under_slow_tv_cr": 0.7196028285675883,
+        "uplift_under_plus_brand_cr": 1.4188551914558172,
+        "uplift_under_plus_organic_cr": -1.930093765349254,
+        "uplift_under_meta_at_experiment_low_cr": 1.2785974995227127,
+        "media_revenue_p10_cr": 12.690180156137606,
+        "media_revenue_p90_cr": 31.28653996232072
+      },
+      {
+        "scenario": "Model optimum within historical range",
+        "meta_cr": 5.59,
+        "google_search_cr": 2.66,
+        "youtube_cr": 1.42,
+        "influencer_cr": 1.32,
+        "tv_cr": 1.23,
+        "amazon_ads_cr": 3.78,
+        "total_cr": 16.0,
+        "incremental_media_revenue_cr": 23.539613840904344,
+        "uplift_vs_status_quo_cr": 1.581352594396174,
+        "uplift_p10_cr": -0.062213077917860925,
+        "uplift_p50_cr": 1.2967993345967037,
+        "uplift_p90_cr": 2.593271434213898,
+        "share_refits_positive_uplift": 0.891,
+        "uplift_under_linear_cr": 2.6867845222381472,
+        "uplift_under_kappa_5_cr": 1.9834664391293586,
+        "uplift_under_kappa_2_cr": 1.3674295626786201,
+        "uplift_under_slow_influencer_cr": 1.7627961066524356,
+        "uplift_under_slow_tv_cr": 0.6848681843572408,
+        "uplift_under_plus_brand_cr": 1.5325693591699303,
+        "uplift_under_plus_organic_cr": -0.17346322235152573,
+        "uplift_under_meta_at_experiment_low_cr": 1.2618872668565004,
+        "media_revenue_p10_cr": 12.81778910018477,
+        "media_revenue_p90_cr": 30.374919891254073
+      },
+      {
+        "scenario": "Recommended (risk-adjusted)",
+        "meta_cr": 5.6000000000000005,
+        "google_search_cr": 2.5799999999999996,
+        "youtube_cr": 1.04,
+        "influencer_cr": 1.3900000000000001,
+        "tv_cr": 1.23,
+        "amazon_ads_cr": 4.16,
+        "total_cr": 16.0,
+        "incremental_media_revenue_cr": 23.018805171962107,
+        "uplift_vs_status_quo_cr": 1.060543925453937,
+        "uplift_p10_cr": 0.4108341174089076,
+        "uplift_p50_cr": 0.9541546720842209,
+        "uplift_p90_cr": 1.529357094360657,
+        "share_refits_positive_uplift": 0.987,
+        "uplift_under_linear_cr": 1.9238382913512588,
+        "uplift_under_kappa_5_cr": 1.4073333836710273,
+        "uplift_under_kappa_2_cr": 0.8697594682310194,
+        "uplift_under_slow_influencer_cr": 1.2036858260384828,
+        "uplift_under_slow_tv_cr": 0.521272787667039,
+        "uplift_under_plus_brand_cr": 1.1888669466503115,
+        "uplift_under_plus_organic_cr": 0.20201907601949498,
+        "uplift_under_meta_at_experiment_low_cr": 0.7363979108003675,
+        "media_revenue_p10_cr": 13.165812061159142,
+        "media_revenue_p90_cr": 29.420167515905778
+      }
+    ],
+    "allocation": [
+      {
+        "channel": "meta",
+        "label": "Meta",
+        "avg_quarter_2025_cr": 5.015519925,
+        "current_share": 0.30826530157355087,
+        "status_quo_16cr_cr": 4.932244825176814,
+        "recommended_cr": 5.6,
+        "recommended_inr": 56000000.0,
+        "recommended_share": 0.35,
+        "change_vs_2025_pct": 0.11653429429851192,
+        "multiplier_vs_2025": 1.116534294298512,
+        "min_allowed_cr": 2.5077599625,
+        "max_allowed_cr": 7.5232798875,
+        "highest_quarter_2023_25_ratio": 1.1165910979807343,
+        "cap_used": 1.1165910979807343,
+        "model_optimum_cr": 6.91,
+        "model_optimum_within_history_cr": 5.59,
+        "marginal_roas_at_recommended": 1.1044443350035649,
+        "marginal_roas_at_status_quo": 1.1891839089343563
+      },
+      {
+        "channel": "google_search",
+        "label": "Google Search",
+        "avg_quarter_2025_cr": 2.3408323,
+        "current_share": 0.14387289566846026,
+        "status_quo_16cr_cr": 2.301966330695364,
+        "recommended_cr": 2.58,
+        "recommended_inr": 25800000.0,
+        "recommended_share": 0.16125,
+        "change_vs_2025_pct": 0.10217207785453053,
+        "multiplier_vs_2025": 1.1021720778545305,
+        "min_allowed_cr": 1.17041615,
+        "max_allowed_cr": 3.51124845,
+        "highest_quarter_2023_25_ratio": 1.1357924700543478,
+        "cap_used": 1.1357924700543478,
+        "model_optimum_cr": 3.51,
+        "model_optimum_within_history_cr": 2.66,
+        "marginal_roas_at_recommended": 1.307361692035558,
+        "marginal_roas_at_status_quo": 1.4117919275874389
+      },
+      {
+        "channel": "youtube",
+        "label": "YouTube",
+        "avg_quarter_2025_cr": 0.9827342847020486,
+        "current_share": 0.06040109204437959,
+        "status_quo_16cr_cr": 0.9664174727100735,
+        "recommended_cr": 1.04,
+        "recommended_inr": 10400000.0,
+        "recommended_share": 0.065,
+        "change_vs_2025_pct": 0.05827181995112096,
+        "multiplier_vs_2025": 1.058271819951121,
+        "min_allowed_cr": 0.4913671423510243,
+        "max_allowed_cr": 1.474101427053073,
+        "highest_quarter_2023_25_ratio": 1.4446539843986788,
+        "cap_used": 1.4446539843986788,
+        "model_optimum_cr": 1.47,
+        "model_optimum_within_history_cr": 1.42,
+        "marginal_roas_at_recommended": 2.1297813534165257,
+        "marginal_roas_at_status_quo": 2.2005658064454097
+      },
+      {
+        "channel": "influencer",
+        "label": "Influencer",
+        "avg_quarter_2025_cr": 1.2405845,
+        "current_share": 0.0762491547713217,
+        "status_quo_16cr_cr": 1.2199864763411474,
+        "recommended_cr": 1.39,
+        "recommended_inr": 13900000.0,
+        "recommended_share": 0.086875,
+        "change_vs_2025_pct": 0.12043959923729508,
+        "multiplier_vs_2025": 1.120439599237295,
+        "min_allowed_cr": 0.62029225,
+        "max_allowed_cr": 1.86087675,
+        "highest_quarter_2023_25_ratio": 2.1151241209284817,
+        "cap_used": 1.5,
+        "model_optimum_cr": 0.76,
+        "model_optimum_within_history_cr": 1.32,
+        "marginal_roas_at_recommended": 0.7045222090105616,
+        "marginal_roas_at_status_quo": 0.7586729931957796
+      },
+      {
+        "channel": "tv",
+        "label": "TV",
+        "avg_quarter_2025_cr": 2.45300045,
+        "current_share": 0.15076700617021394,
+        "status_quo_16cr_cr": 2.412272098723423,
+        "recommended_cr": 1.23,
+        "recommended_inr": 12300000.0,
+        "recommended_share": 0.076875,
+        "change_vs_2025_pct": -0.49857326768937205,
+        "multiplier_vs_2025": 0.501426732310628,
+        "min_allowed_cr": 1.226500225,
+        "max_allowed_cr": 3.679500675,
+        "highest_quarter_2023_25_ratio": 2.5537811458615916,
+        "cap_used": 1.5,
+        "model_optimum_cr": 1.23,
+        "model_optimum_within_history_cr": 1.23,
+        "marginal_roas_at_recommended": 0.3414640290294879,
+        "marginal_roas_at_status_quo": 0.27366538956692915
+      },
+      {
+        "channel": "amazon_ads",
+        "label": "Amazon Ads",
+        "avg_quarter_2025_cr": 4.23746955,
+        "current_share": 0.2604445497720735,
+        "status_quo_16cr_cr": 4.167112796353177,
+        "recommended_cr": 4.16,
+        "recommended_inr": 41600000.0,
+        "recommended_share": 0.26,
+        "change_vs_2025_pct": -0.018282031076777838,
+        "multiplier_vs_2025": 0.9817179689232222,
+        "min_allowed_cr": 2.118734775,
+        "max_allowed_cr": 6.356204325,
+        "highest_quarter_2023_25_ratio": 1.1473155010636005,
+        "cap_used": 1.1473155010636005,
+        "model_optimum_cr": 2.12,
+        "model_optimum_within_history_cr": 3.78,
+        "marginal_roas_at_recommended": 0.6875206435592409,
+        "marginal_roas_at_status_quo": 0.6868360120421196
+      }
+    ],
+    "checks": {
+      "recommended": {
+        "sum_equals_budget": true,
+        "within_lower_bounds": true,
+        "within_upper_bounds": true,
+        "shares_sum_to_100pct": true,
+        "no_negative": true
+      },
+      "model_optimum": {
+        "sum_equals_budget": true,
+        "within_lower_bounds": true,
+        "within_upper_bounds": true,
+        "shares_sum_to_100pct": true,
+        "no_negative": true
+      },
+      "model_optimum_within_history": {
+        "sum_equals_budget": true,
+        "within_lower_bounds": true,
+        "within_upper_bounds": true,
+        "shares_sum_to_100pct": true,
+        "no_negative": true
+      },
+      "status_quo_16cr": {
+        "sum_equals_budget": true,
+        "within_lower_bounds": true,
+        "within_upper_bounds": true,
+        "shares_sum_to_100pct": true,
+        "no_negative": true
+      }
+    },
+    "quarter_ratio": [
+      {
+        "meta": 0.6731131867649793,
+        "google_search": 0.45563669810947155,
+        "youtube": 1.3356873983469193,
+        "influencer": 0.70550962066671,
+        "tv": 0.31779056542773976,
+        "amazon_ads": 0.6327705174896183
+      },
+      {
+        "meta": 0.8376356315641593,
+        "google_search": 0.6173250001719474,
+        "youtube": 0.9216682618075265,
+        "influencer": 1.3919515357478673,
+        "tv": 0.8311375972230254,
+        "amazon_ads": 0.6793196897426673
+      },
+      {
+        "meta": 0.8305625064384526,
+        "google_search": 0.6406546081921375,
+        "youtube": 1.1631052440045366,
+        "influencer": 2.1151241209284817,
+        "tv": 0.0,
+        "amazon_ads": 0.7321018507377829
+      },
+      {
+        "meta": 0.8078325000373715,
+        "google_search": 0.6609879742346344,
+        "youtube": 0.911596465031859,
+        "influencer": 0.1954757616268783,
+        "tv": 2.3005364308025302,
+        "amazon_ads": 0.8729505324704929
+      },
+      {
+        "meta": 0.8718398222692735,
+        "google_search": 0.6464516061231725,
+        "youtube": 0.9176470058654572,
+        "influencer": 0.4620979868763474,
+        "tv": 0.0,
+        "amazon_ads": 0.7673166878567894
+      },
+      {
+        "meta": 0.9340208532817263,
+        "google_search": 0.7963920354311584,
+        "youtube": 1.4446539843986788,
+        "influencer": 1.7123260850026742,
+        "tv": 1.3633364396651455,
+        "amazon_ads": 0.7687727219184384
+      },
+      {
+        "meta": 0.7995465395344831,
+        "google_search": 0.7835514744050652,
+        "youtube": 1.1567641025394526,
+        "influencer": 1.662382449563089,
+        "tv": 0.0,
+        "amazon_ads": 0.8658101153788822
+      },
+      {
+        "meta": 1.0677471289280143,
+        "google_search": 0.8496966228635857,
+        "youtube": 0.9704896988397619,
+        "influencer": 0.6544860104249247,
+        "tv": 2.467476025126697,
+        "amazon_ads": 1.057895318681405
+      },
+      {
+        "meta": 0.9397222362744377,
+        "google_search": 0.7852201543869674,
+        "youtube": 0.8579682352851186,
+        "influencer": 1.015682043423886,
+        "tv": 0.3532082923180874,
+        "amazon_ads": 0.9228361298785026
+      },
+      {
+        "meta": 0.9318239524290196,
+        "google_search": 0.991620758138035,
+        "youtube": 0.9237783324954776,
+        "influencer": 1.924513001734263,
+        "tv": 1.093010561820321,
+        "amazon_ads": 0.8537723415617229
+      },
+      {
+        "meta": 1.0118627133158085,
+        "google_search": 1.1357924700543478,
+        "youtube": 1.0703501611515591,
+        "influencer": 0.865180969131889,
+        "tv": 0.0,
+        "amazon_ads": 1.076076027496174
+      },
+      {
+        "meta": 1.1165910979807343,
+        "google_search": 1.08736661742065,
+        "youtube": 1.1479032710678445,
+        "influencer": 0.19462398570996173,
+        "tv": 2.5537811458615916,
+        "amazon_ads": 1.1473155010636005
+      }
+    ],
+    "peaks": [
+      {
+        "channel": "meta",
+        "multiplier": 1.116534294298512,
+        "planned_peak_week_inr": 6107357.733206494,
+        "historical_max_week_inr": 5892612.0,
+        "ratio": 1.0364432162182906,
+        "weeks_above_historical_max": 1,
+        "spend_above_max_inr": 214745.73320649378,
+        "paced_peak_ratio": 1.0,
+        "paced_total_matches": true
+      },
+      {
+        "channel": "google_search",
+        "multiplier": 1.1021720778545305,
+        "planned_peak_week_inr": 3740830.447358403,
+        "historical_max_week_inr": 3394053.0,
+        "ratio": 1.1021720778545305,
+        "weeks_above_historical_max": 1,
+        "spend_above_max_inr": 346777.4473584029,
+        "paced_peak_ratio": 1.0,
+        "paced_total_matches": true
+      },
+      {
+        "channel": "youtube",
+        "multiplier": 1.058271819951121,
+        "planned_peak_week_inr": 1436188.0947584058,
+        "historical_max_week_inr": 1578990.0,
+        "ratio": 0.9095612351936401,
+        "weeks_above_historical_max": 0,
+        "spend_above_max_inr": 0.0,
+        "paced_peak_ratio": 0.9095612351936401,
+        "paced_total_matches": true
+      },
+      {
+        "channel": "influencer",
+        "multiplier": 1.120439599237295,
+        "planned_peak_week_inr": 7322879.497527175,
+        "historical_max_week_inr": 6535720.0,
+        "ratio": 1.120439599237295,
+        "weeks_above_historical_max": 2,
+        "spend_above_max_inr": 1510689.2302136626,
+        "paced_peak_ratio": 1.0,
+        "paced_total_matches": true
+      },
+      {
+        "channel": "tv",
+        "multiplier": 0.501426732310628,
+        "planned_peak_week_inr": 6902860.021896857,
+        "historical_max_week_inr": 13766438.0,
+        "ratio": 0.501426732310628,
+        "weeks_above_historical_max": 0,
+        "spend_above_max_inr": 0.0,
+        "paced_peak_ratio": 0.501426732310628,
+        "paced_total_matches": true
+      },
+      {
+        "channel": "amazon_ads",
+        "multiplier": 0.9817179689232222,
+        "planned_peak_week_inr": 6074070.691552226,
+        "historical_max_week_inr": 6187185.0,
+        "ratio": 0.9817179689232222,
+        "weeks_above_historical_max": 0,
+        "spend_above_max_inr": 0.0,
+        "paced_peak_ratio": 0.9817179689232222,
+        "paced_total_matches": true
+      }
+    ],
+    "status_quo_mult": 0.9833965169975502,
+    "pacing": {
+      "weeks_above_historical_max": 4,
+      "channels_above": [
+        "meta",
+        "google_search",
+        "influencer"
+      ],
+      "spend_above_max_cr": 0.20722124107785592,
+      "uplift_unpaced_cr": 1.0605439255539144,
+      "uplift_paced_cr": 1.0859242509690006,
+      "uplift_paced_p10_cr": 0.43504888000829917,
+      "uplift_paced_p90_cr": 1.5624788240637766
+    },
+    "horizon": {
+      "q1_2025_live_weeks": {
+        "meta": 13,
+        "google_search": 13,
+        "youtube": 12,
+        "influencer": 13,
+        "tv": 1,
+        "amazon_ads": 13
+      },
+      "q1_2025_spend_cr": {
+        "meta": 4.7131956,
+        "google_search": 1.8380687,
+        "youtube": 0.8431548,
+        "influencer": 1.2600394,
+        "tv": 0.8664201,
+        "amazon_ads": 3.91049
+      }
+    }
+  },
+  "cleaning_sensitivity": [
+    {
+      "variant": "Chosen treatments",
+      "r2": 0.9403278572582979,
+      "meta": 2.29326610449085,
+      "google_search": 3.149451139840032,
+      "youtube": 3.595075420821921,
+      "influencer": 1.7794116928768648,
+      "tv": 0.4489345468615136,
+      "amazon_ads": 1.3862263705977784
+    },
+    {
+      "variant": "YouTube missing = 0",
+      "r2": 0.9402115713364244,
+      "meta": 2.301907847414296,
+      "google_search": 3.117772167126251,
+      "youtube": 3.02434587999723,
+      "influencer": 1.7905373327114107,
+      "tv": 0.4382257834017482,
+      "amazon_ads": 1.3643810532726555
+    },
+    {
+      "variant": "YouTube missing interpolated",
+      "r2": 0.9404980569889901,
+      "meta": 2.3363483506587843,
+      "google_search": 3.148580106802271,
+      "youtube": 3.779078006375453,
+      "influencer": 1.7766077313166748,
+      "tv": 0.44425486703914463,
+      "amazon_ads": 1.3869193417320744
+    },
+    {
+      "variant": "Meta Q4-23 from impressions x CPM",
+      "r2": 0.9403404913515501,
+      "meta": 2.2670760549045283,
+      "google_search": 3.1911523758646148,
+      "youtube": 3.591464662563821,
+      "influencer": 1.782157735184659,
+      "tv": 0.4529943280595846,
+      "amazon_ads": 1.4267995440799681
+    },
+    {
+      "variant": "TV credit netted off flight",
+      "r2": 0.9403109752866392,
+      "meta": 2.301212658178426,
+      "google_search": 3.1537741442593408,
+      "youtube": 3.606912441808719,
+      "influencer": 1.7863792965363658,
+      "tv": 0.44921196937803864,
+      "amazon_ads": 1.3905037215199756
+    },
+    {
+      "variant": "YouTube weeks dropped from fit",
+      "r2": 0.9396298967533434,
+      "meta": 2.4419796876763185,
+      "google_search": 2.885331703793881,
+      "youtube": 2.7916624757644994,
+      "influencer": 1.734328358425651,
+      "tv": 0.4365211650459173,
+      "amazon_ads": 1.4304305165852575
+    },
+    {
+      "variant": "Meta Q4-23 left uncorrected",
+      "r2": 0.9383171962484896,
+      "meta": 0.7097689844660997,
+      "google_search": 3.6263989572946045,
+      "youtube": 3.116622930005448,
+      "influencer": 1.7797136811675667,
+      "tv": 0.4651657241765107,
+      "amazon_ads": 1.2701122486746388
+    }
+  ],
+  "decay_sensitivity": [
+    {
+      "channel": "meta",
+      "decay": 0.0,
+      "chosen": false,
+      "cv_mae": 1633833.0502797011,
+      "avg_roas": 1.4162022101221157,
+      "cv_vs_best_pct": 0.03968000093115931
+    },
+    {
+      "channel": "meta",
+      "decay": 0.2,
+      "chosen": true,
+      "cv_mae": 1571476.8475073155,
+      "avg_roas": 1.6424071366022954,
+      "cv_vs_best_pct": 0.0
+    },
+    {
+      "channel": "meta",
+      "decay": 0.4,
+      "chosen": false,
+      "cv_mae": 1594473.695817615,
+      "avg_roas": 1.8108164286337536,
+      "cv_vs_best_pct": 0.014633908445280008
+    },
+    {
+      "channel": "meta",
+      "decay": 0.6,
+      "chosen": false,
+      "cv_mae": 1761141.6080176164,
+      "avg_roas": 1.7809199447391695,
+      "cv_vs_best_pct": 0.12069204889091956
+    },
+    {
+      "channel": "meta",
+      "decay": 0.8,
+      "chosen": false,
+      "cv_mae": 2857342.791172738,
+      "avg_roas": 1.0222686017896385,
+      "cv_vs_best_pct": 0.8182531901154444
+    },
+    {
+      "channel": "google_search",
+      "decay": 0.0,
+      "chosen": true,
+      "cv_mae": 1571476.8475073155,
+      "avg_roas": 2.0907787301905727,
+      "cv_vs_best_pct": 0.0
+    },
+    {
+      "channel": "google_search",
+      "decay": 0.2,
+      "chosen": false,
+      "cv_mae": 1603432.9147684686,
+      "avg_roas": 2.829087459794107,
+      "cv_vs_best_pct": 0.020335054450113077
+    },
+    {
+      "channel": "google_search",
+      "decay": 0.4,
+      "chosen": false,
+      "cv_mae": 1742644.798273611,
+      "avg_roas": 2.863375151149656,
+      "cv_vs_best_pct": 0.10892171337923506
+    },
+    {
+      "channel": "google_search",
+      "decay": 0.6,
+      "chosen": false,
+      "cv_mae": 2062438.6663442643,
+      "avg_roas": 2.5275041292708993,
+      "cv_vs_best_pct": 0.31242065043192646
+    },
+    {
+      "channel": "google_search",
+      "decay": 0.8,
+      "chosen": false,
+      "cv_mae": 2750098.3621434267,
+      "avg_roas": 0.8152560638472793,
+      "cv_vs_best_pct": 0.7500088318231648
+    },
+    {
+      "channel": "youtube",
+      "decay": 0.0,
+      "chosen": false,
+      "cv_mae": 1731098.1335611038,
+      "avg_roas": 0.7483516742858666,
+      "cv_vs_best_pct": 0.10157406156315973
+    },
+    {
+      "channel": "youtube",
+      "decay": 0.2,
+      "chosen": false,
+      "cv_mae": 1754275.7702762932,
+      "avg_roas": 1.206064159241457,
+      "cv_vs_best_pct": 0.11632301364091635
+    },
+    {
+      "channel": "youtube",
+      "decay": 0.4,
+      "chosen": false,
+      "cv_mae": 1753459.3812070054,
+      "avg_roas": 1.8930991452889339,
+      "cv_vs_best_pct": 0.1158035092838634
+    },
+    {
+      "channel": "youtube",
+      "decay": 0.6,
+      "chosen": false,
+      "cv_mae": 1685424.6443346052,
+      "avg_roas": 2.7109052517878016,
+      "cv_vs_best_pct": 0.07251000675449615
+    },
+    {
+      "channel": "youtube",
+      "decay": 0.8,
+      "chosen": true,
+      "cv_mae": 1571476.8475073155,
+      "avg_roas": 2.8010995361655193,
+      "cv_vs_best_pct": 0.0
+    },
+    {
+      "channel": "influencer",
+      "decay": 0.0,
+      "chosen": false,
+      "cv_mae": 1645604.2358381369,
+      "avg_roas": 0.5279092374795621,
+      "cv_vs_best_pct": 0.047170525259982554
+    },
+    {
+      "channel": "influencer",
+      "decay": 0.2,
+      "chosen": false,
+      "cv_mae": 1578175.3204842687,
+      "avg_roas": 0.7858590429887438,
+      "cv_vs_best_pct": 0.004262533671799407
+    },
+    {
+      "channel": "influencer",
+      "decay": 0.4,
+      "chosen": true,
+      "cv_mae": 1571476.8475073155,
+      "avg_roas": 1.1115726799129872,
+      "cv_vs_best_pct": 0.0
+    },
+    {
+      "channel": "influencer",
+      "decay": 0.6,
+      "chosen": false,
+      "cv_mae": 1585110.091549031,
+      "avg_roas": 1.6253976758220667,
+      "cv_vs_best_pct": 0.008675434234580504
+    },
+    {
+      "channel": "influencer",
+      "decay": 0.8,
+      "chosen": false,
+      "cv_mae": 1594696.3527400582,
+      "avg_roas": 2.5116935443793107,
+      "cv_vs_best_pct": 0.01477559486133928
+    },
+    {
+      "channel": "tv",
+      "decay": 0.0,
+      "chosen": false,
+      "cv_mae": 1668305.673906546,
+      "avg_roas": 0.217122149209756,
+      "cv_vs_best_pct": 0.06161645114455294
+    },
+    {
+      "channel": "tv",
+      "decay": 0.2,
+      "chosen": false,
+      "cv_mae": 1623940.4246926382,
+      "avg_roas": 0.27308419124603855,
+      "cv_vs_best_pct": 0.0333848871324709
+    },
+    {
+      "channel": "tv",
+      "decay": 0.4,
+      "chosen": true,
+      "cv_mae": 1571476.8475073155,
+      "avg_roas": 0.34781965673786486,
+      "cv_vs_best_pct": 0.0
+    },
+    {
+      "channel": "tv",
+      "decay": 0.6,
+      "chosen": false,
+      "cv_mae": 1602937.6745625932,
+      "avg_roas": 0.46397976017071724,
+      "cv_vs_best_pct": 0.020019911273386537
+    },
+    {
+      "channel": "tv",
+      "decay": 0.8,
+      "chosen": false,
+      "cv_mae": 1711418.1272429281,
+      "avg_roas": 0.7216035153866338,
+      "cv_vs_best_pct": 0.0890508059075692
+    },
+    {
+      "channel": "amazon_ads",
+      "decay": 0.0,
+      "chosen": true,
+      "cv_mae": 1571476.8475073155,
+      "avg_roas": 0.9688084730862326,
+      "cv_vs_best_pct": 0.0
+    },
+    {
+      "channel": "amazon_ads",
+      "decay": 0.2,
+      "chosen": false,
+      "cv_mae": 1585020.585659326,
+      "avg_roas": 1.2230509700487815,
+      "cv_vs_best_pct": 0.00861847769090196
+    },
+    {
+      "channel": "amazon_ads",
+      "decay": 0.4,
+      "chosen": false,
+      "cv_mae": 1730598.917742486,
+      "avg_roas": 1.1521260479618594,
+      "cv_vs_best_pct": 0.10125638852877206
+    },
+    {
+      "channel": "amazon_ads",
+      "decay": 0.6,
+      "chosen": false,
+      "cv_mae": 2361677.91522268,
+      "avg_roas": 0.7383142455633114,
+      "cv_vs_best_pct": 0.5028397770980755
+    },
+    {
+      "channel": "amazon_ads",
+      "decay": 0.8,
+      "chosen": false,
+      "cv_mae": 3347389.1115825195,
+      "avg_roas": -0.08873756608731416,
+      "cv_vs_best_pct": 1.1300912685364501
+    }
+  ],
+  "context": {
+    "q1_2025_revenue_cr": 68.9954469,
+    "avg_quarter_revenue_2025_cr": 78.072821075,
+    "revenue_by_iso_year_cr": {
+      "2023": 242.7559595,
+      "2024": 277.4242845,
+      "2025": 312.2912843
+    },
+    "channel_spend_by_iso_year_cr": {
+      "meta": {
+        "2023": 15.7945936,
+        "2024": 18.4227788,
+        "2025": 20.0620797
+      },
+      "google_search": {
+        "2023": 5.5585504,
+        "2024": 7.2006149,
+        "2025": 9.3633292
+      },
+      "youtube": {
+        "2023": 4.2572613,
+        "2024": 4.412039416796284,
+        "2025": 3.9309371388081944
+      },
+      "influencer": {
+        "2023": 5.4685722,
+        "2024": 5.5718279,
+        "2025": 4.962338
+      },
+      "tv": {
+        "2023": 8.4615382,
+        "2024": 9.3969847,
+        "2025": 9.8120018
+      },
+      "amazon_ads": {
+        "2023": 12.3613029,
+        "2024": 14.6607753,
+        "2025": 16.9498782
+      }
+    },
+    "spend_by_iso_year_cr": {
+      "2023": 51.9018186,
+      "2024": 59.66502101679628,
+      "2025": 65.0805640388082
+    },
+    "aov_by_iso_year": {
+      "2023": 534.9737753588423,
+      "2024": 564.966785141819,
+      "2025": 597.6644777208272
+    },
+    "price_index_by_iso_year": {
+      "2023": 101.23461538461537,
+      "2024": 105.53653846153846,
+      "2025": 109.58269230769233
+    }
+  },
+  "settings": {
+    "n_boot": 1000,
+    "block_len": 8,
+    "seed": 20260101,
+    "controls": [
+      "festive_flag",
+      "marketplace_sale_flag",
+      "competitor_promo_flag",
+      "new_launch_flag",
+      "avg_discount_pct",
+      "price_index"
+    ],
+    "budget_cr": 16.0,
+    "risk_aversion": 1.0
+  }
+}

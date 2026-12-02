@@ -1,0 +1,13 @@
+{
+  "weeks_above_historical_max": 4,
+  "channels_above": [
+    "meta",
+    "google_search",
+    "influencer"
+  ],
+  "spend_above_max_cr": 0.20722124107785592,
+  "uplift_unpaced_cr": 1.0605439255539144,
+  "uplift_paced_cr": 1.0859242509690006,
+  "uplift_paced_p10_cr": 0.43504888000829917,
+  "uplift_paced_p90_cr": 1.5624788240637766
+}
